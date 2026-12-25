@@ -105,6 +105,17 @@ document.addEventListener('click',function(e){
 let f=e.target.closest&&e.target.closest('iframe');
 if(f)f.dataset.touched=1;
 },true);
+document.querySelectorAll('iframe').forEach(function(f){
+if(f.src.indexOf('spotify')>-1&&!f.dataset.bk){
+f.dataset.bk=1;
+let a=document.createElement('a');
+a.href=f.src.replace('/embed/','/').split('?')[0];
+a.target='_blank';
+a.textContent='Gaana na chale to yahan click karo ↗';
+a.style.cssText='display:block;text-align:center;color:#3ddc84;padding:10px;font-size:14px';
+f.after(a);
+}
+});
 function cleanText(){
 let w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
 let n;while(n=w.nextNode()){
