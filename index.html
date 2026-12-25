@@ -199,6 +199,27 @@ function updTime(){
  });
 }
 updTime();setInterval(updTime,1000);
+</script><script id="card-code">function cardCode(){
+let els=[...document.querySelectorAll('div,section,a')].filter(function(e){return /ARNAB DAS/i.test(e.textContent)&&/click karke dekho/i.test(e.textContent)&&e.querySelector('img')&&e.textContent.trim().length<100});
+if(!els.length||document.getElementById('ccv'))return;
+let card=els[0];card.style.position='relative';card.style.overflow='hidden';
+let cv=document.createElement('canvas');cv.id='ccv';
+cv.style.cssText='position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none';
+card.prepend(cv);
+[...card.children].forEach(function(e){if(e!==cv){e.style.position='relative';e.style.zIndex='1'}});
+let x=cv.getContext('2d');let drops=[];
+function size(){cv.width=card.offsetWidth;cv.height=card.offsetHeight;drops=Array(Math.floor(cv.width/16)).fill(0)}
+size();
+setInterval(function(){
+x.fillStyle='rgba(0,0,0,0.18)';x.fillRect(0,0,cv.width,cv.height);
+x.fillStyle='#ffd400';x.font='14px monospace';
+let ch='01{}<>/=;ARNAB';
+drops.forEach(function(y,i){
+x.fillText(ch[Math.floor(Math.random()*ch.length)],i*16,y*16);
+drops[i]=y*16>cv.height&&Math.random()>0.97?0:y+1});
+},60);
+}
+cardCode();setInterval(cardCode,800);
 </script></body></html>
 𝙘𝙖𝙩 > 𝙡𝙞𝙫𝙚.𝙝𝙩𝙢𝙡 << 'EOF'
 <h2>🟢</h2><p>𝙏𝙞𝙢𝙚: <span id="clock"></span></p><p>𝙎𝙩𝙖𝙩𝙪𝙨: <b style="color:#3ddc84">● 𝙊𝙣𝙡𝙞𝙣𝙚 𝙉𝙤𝙬</b></p><img src="https://github-readme-stats.vercel.app/api?username=arnabdas789&show_icons=true&theme=dark"><br><script>function updClock(){var e=document.getElementById('clock');if(e)e.innerText=new Date().toLocaleTimeString('en-IN');}updClock();setInterval(updClock,1000);</script>
