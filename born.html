@@ -48,3 +48,37 @@ let c=document.getElementById('mx'),x=c.getContext('2d');c.width=innerWidth;c.he
 let d=Array(Math.floor(innerWidth/16)).fill(1),s='01<>/{}();$#';
 setInterval(()=>{x.fillStyle='rgba(0,0,0,.08)';x.fillRect(0,0,c.width,c.height);x.fillStyle='#00ff88';x.font='14px monospace';d.forEach((y,i)=>{x.fillText(s[Math.random()*s.length|0],i*16,y*16);d[i]=y*16>c.height&&Math.random()>.98?0:y+1})},50);
 </script><!--/anim-->
+<script id="watchdog">
+function fixImg(im){
+if(im.dataset.f>3)return;
+im.dataset.f=(+im.dataset.f||0)+1;
+let s=im.src.split('?')[0];
+im.src=im.src+(im.src.indexOf('?')>-1?'&':'?')+'t='+Date.now();
+}
+setInterval(function(){
+document.querySelectorAll('img').forEach(function(im){
+if(im.complete&&im.naturalWidth==0&&im.src.indexOf('http')==0)fixImg(im);
+});
+},15000);
+document.querySelectorAll('iframe').forEach(function(f){
+f.addEventListener('load',function(){f.dataset.ok=1});
+setTimeout(function(){if(!f.dataset.ok)f.src=f.src},20000);
+});
+setInterval(function(){
+document.querySelectorAll('iframe').forEach(function(f){
+if(f.src.indexOf('spotify')>-1&&!f.dataset.touched)f.src=f.src;
+});
+},300000);
+document.addEventListener('click',function(e){
+let f=e.target.closest&&e.target.closest('iframe');
+if(f)f.dataset.touched=1;
+},true);
+function cleanText(){
+let w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+let n;while(n=w.nextNode()){
+if(n.nodeValue.indexOf('&nbsp;')>-1)n.nodeValue=n.nodeValue.replace(/&nbsp;/g,' ');
+if(n.nodeValue.indexOf('upstream')>-1)n.nodeValue='Music dobara load ho raha hai...';
+}
+}
+cleanText();setInterval(cleanText,5000);
+</script>
