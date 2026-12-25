@@ -1,0 +1,312 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Arnab Das</title><style>body{background:#0d1117;color:#fff;font-family:sans-serif;text-align:center;padding:15px;margin:0}.card{max-width:480px;margin:auto}img.main{width:140px;height:140px;border-radius:50%;object-fit:cover;border:4px solid #fff}.badge{display:inline-block;padding:6px 12px;border-radius:6px;margin:3px;font-weight:bold;font-size:13px;color:#fff}.insta{background:#161b22;border-radius:15px;padding:15px;margin:15px 0;text-align:left}.btn{display:inline-block;background:#fff;color:#000;padding:9px 16px;border-radius:20px;text-decoration:none;margin:4px;font-weight:bold}#chat{background:#161b22;padding:10px;border-radius:10px;text-align:left;height:100px;overflow:auto}</style></head><body><style id="run-css">@keyframes runtext{from{transform:translateX(100%)}to{transform:translateX(-100%)}}#runbar{overflow:hidden;background:#000;border-bottom:1px solid #00ff88;padding:8px 0;position:sticky;top:0;z-index:99}#runbar div{display:inline-block;white-space:nowrap;color:#00ff88;font-family:monospace;font-weight:bold;animation:runtext 12s linear infinite}</style><div id="runbar"><div>Assalamu alaikum guys &nbsp;•&nbsp; Hello friends &nbsp;•&nbsp; Kamon acho bhai &nbsp;•&nbsp; From Kolkata, India &nbsp;•&nbsp; ARNAB &nbsp;•&nbsp;</div></div><div class="card"><img class="main" src="https://files.catbox.moe/1i38it.jpg"><h1>Hello, I am Arnab</h1><h2>From Kolkata, West Bengal</h2><p>ARNAB - me/she/her</p><p><b>100</b> Posts | <b>7,756</b> Followers | <b>1,745</b> Following</p><p>-3:17<br>WHAT'S LIFE WITHOUT A LITTLE RISK<br>-STRANGER<br>HEAVEN IS A PLACE ON EARTH WITH UH</p><a class="btn" href="https://wa.me/916291442697">WhatsApp</a></a>
+<div id="speedbox" style="background:#161b22;border-radius:15px;padding:15px;margin:15px auto;max-width:480px;text-align:center">
+
+<div id="speed" style="font-size:34px;font-weight:bold;color:#3ddc84">Checking...</div>
+<div id="nettype" style="color:#aaa;font-size:13px"></div>
+</div>
+<script>
+
+function fancy(t){
+ let m={'0':'𝟬','1':'𝟭','2':'𝟮','3':'𝟯','4':'𝟰','5':'𝟱','6':'𝟲','7':'𝟳','8':'𝟴','9':'𝟵','M':'𝙈','b':'𝙗','p':'𝙥','s':'𝙨','N':'𝙉','o':'𝙤','e':'𝙚','t':'𝙩'};
+ return t.split('').map(c=>m[c]||c).join('');
+}
+async function speedTest(){
+ try{
+  let t=Date.now(),got=0;
+  let r=await fetch('demo.mp4?x='+t,{cache:'no-store'});
+  let rd=r.body.getReader();
+  while(got<300000){let {done,value}=await rd.read();if(done)break;got+=value.length;}
+  rd.cancel();
+  let sec=(Date.now()-t)/1000;
+  document.getElementById('speed').innerText=fancy((got*8/sec/1000000).toFixed(2)+' Mbps');
+  let c=navigator.connection;
+  document.getElementById('nettype').innerText=c?('Network: '+(c.effectiveType||'').toUpperCase()):'';
+ }catch(e){
+  let c=navigator.connection;
+  document.getElementById('speed').innerText=c&&c.downlink?fancy(c.downlink+' Mbps'):'No Net';
+ }
+}
+speedTest();setInterval(speedTest,5000);
+</script>
+
+
+<h2>Techs, Frameworks & Tools</h2><div><span class="badge" style="background:#e44d26">GIT</span><span class="badge" style="background:#fff;color:#000">JEKYLL</span><span class="badge" style="background:#ff6f00">TENSORFLOW</span><span class="badge" style="background:#ee4c2c">PYTORCH</span><span class="badge" style="background:#150458">PANDAS</span><span class="badge" style="background:#d00000">KERAS</span><span class="badge" style="background:#013243">NUMPY</span><span class="badge" style="background:#0078d6">WINDOWS</span><span class="badge" style="background:#3ddc84;color:#000">ANDROID</span><span class="badge" style="background:#007acc">VISUAL STUDIO CODE</span><span class="badge" style="background:#f37626">JUPYTER</span><span class="badge" style="background:#000">PYCHARM</span><span class="badge" style="background:#3776ab">PYTHON</span><span class="badge" style="background:#f7df1e;color:#000">JAVASCRIPT</span><span class="badge" style="background:#e34f26">HTML5</span><span class="badge" style="background:#1572b6">CSS3</span></div><div class="insta"><h2>Social Networks:</h2><p style="font-size:30px;text-align:center">📘 📸 🐦 💼 ▶️ 🐱</p><p style="text-align:center"><a href="https://instagram.com/arnabdas_789" style="color:#fff">Instagram: @arnabdas_789</a><br><a href="https://github.com/arnabdas789" style="color:#fff">GitHub: arnabdas789</a></p></div><h2>ARNAB AI</h2><div id="chat"></div><input id="q" placeholder="Likho Hi" style="padding:10px;width:60%;border-radius:10px"><button onclick="ask()" style="padding:10px;background:#fff;color:#000;border-radius:10px">Ask</button><script>function ask(){let i=document.getElementById('q').value;let c=document.getElementById('chat');c.innerHTML+="<p><b>Tum:</b> "+i+"</p><p><b>Arnab AI:</b> Main Arnab AI hu! Arnab Das ne mujhe banaya hai. Insta: @arnabdas_789</p>";}</script></div><div id="click-links" style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-width:560px;margin:25px auto;padding:10px">
+<a href="https://www.microsoft.com/windows" target="_blank" style="color:#fff;background:#111;padding:14px 20px;border-radius:16px;text-decoration:none;font-weight:bold;animation:liveborder 3s linear infinite">🪟 Windows</a>
+<a href="https://github.com/arnabdas789" target="_blank" style="color:#fff;background:#111;padding:14px 20px;border-radius:16px;text-decoration:none;font-weight:bold;animation:liveborder 3s linear infinite">🐙 GitHub</a>
+<a href="https://instagram.com/arnabdas_789" target="_blank" style="color:#fff;background:#111;padding:14px 20px;border-radius:16px;text-decoration:none;font-weight:bold;animation:liveborder 3s linear infinite">📸 Instagram</a>
+<a href="https://www.youtube.com" target="_blank" style="color:#fff;background:#111;padding:14px 20px;border-radius:16px;text-decoration:none;font-weight:bold;animation:liveborder 3s linear infinite">▶️ YouTube</a>
+<a href="https://www.linkedin.com" target="_blank" style="color:#fff;background:#111;padding:14px 20px;border-radius:16px;text-decoration:none;font-weight:bold;animation:liveborder 3s linear infinite">💼 LinkedIn</a>
+<a href="https://www.google.com" target="_blank" style="color:#fff;background:#111;padding:14px 20px;border-radius:16px;text-decoration:none;font-weight:bold;animation:liveborder 3s linear infinite">🔍 Google</a>
+</div><div id="shopping-apks" style="margin:20px">
+<p style="color:#d4af37;letter-spacing:4px;font-size:12px;margin-bottom:16px">SHOPPING APPS</p><a href="https://play.google.com/store/apps/details?id=com.amazon.mShop.android.shopping" target="_blank" style="display:flex;align-items:center;gap:16px;background:#0d0d0d;border:1px solid rgba(212,175,55,.3);border-radius:18px;padding:16px;margin-bottom:12px;text-decoration:none">
+<img src="https://cdn.simpleicons.org/amazon/d4af37" width="48" onerror="this.style.display='none'">
+<span><b style="color:#fff;font-size:18px">Amazon</b><br><span style="color:#999;font-size:13px">Online Shopping · APK Download</span></span>
+<span style="margin-left:auto;color:#d4af37">⬇</span></a><a href="https://play.google.com/store/apps/details?id=com.flipkart.android" target="_blank" style="display:flex;align-items:center;gap:16px;background:#0d0d0d;border:1px solid rgba(212,175,55,.3);border-radius:18px;padding:16px;margin-bottom:12px;text-decoration:none">
+<img src="https://cdn.simpleicons.org/flipkart/d4af37" width="48" onerror="this.style.display='none'">
+<span><b style="color:#fff;font-size:18px">Flipkart</b><br><span style="color:#999;font-size:13px">Online Shopping · APK Download</span></span>
+<span style="margin-left:auto;color:#d4af37">⬇</span></a><a href="https://play.google.com/store/apps/details?id=com.meesho.supply" target="_blank" style="display:flex;align-items:center;gap:16px;background:#0d0d0d;border:1px solid rgba(212,175,55,.3);border-radius:18px;padding:16px;margin-bottom:12px;text-decoration:none">
+<img src="https://cdn.simpleicons.org/meesho/d4af37" width="48" onerror="this.style.display='none'">
+<span><b style="color:#fff;font-size:18px">Meesho</b><br><span style="color:#999;font-size:13px">Online Shopping · APK Download</span></span>
+<span style="margin-left:auto;color:#d4af37">⬇</span></a><a href="https://play.google.com/store/apps/details?id=com.myntra.android" target="_blank" style="display:flex;align-items:center;gap:16px;background:#0d0d0d;border:1px solid rgba(212,175,55,.3);border-radius:18px;padding:16px;margin-bottom:12px;text-decoration:none">
+<img src="https://cdn.simpleicons.org/myntra/d4af37" width="48" onerror="this.style.display='none'">
+<span><b style="color:#fff;font-size:18px">Myntra</b><br><span style="color:#999;font-size:13px">Fashion Shopping · APK Download</span></span>
+<span style="margin-left:auto;color:#d4af37">⬇</span></a></div><script id="remove-live">
+function killLive(){
+ document.querySelectorAll('div,section,p,span,h1,h2,h3').forEach(e=>{
+  let t=e.textContent.trim();
+  if(/live age/i.test(t) && t.length<120) e.remove();
+  if(t==''||t=='🔴'||t=='●') e.remove();
+ });
+}
+killLive(); setInterval(killLive,1000);
+</script>
+<section id="extra-sections" style="max-width:900px;margin:30px auto;padding:0 16px;font-family:sans-serif;color:#fff">
+<style>
+#extra-sections h2{margin:28px 0 12px;font-size:22px}
+#extra-sections .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+#extra-sections .card{background:#1a1a1a;border:1px solid #333;border-radius:14px;padding:16px 10px;text-align:center}
+#extra-sections .card img{width:42px;height:42px}
+#extra-sections .icon{font-size:36px;line-height:42px}
+#extra-sections .card p{margin:8px 0 0;font-size:14px}
+</style>
+
+<h2>Skills</h2>
+<div class="grid">
+<div class="card"><div class="icon">🌐</div><p>Website Banana</p></div>
+<div class="card"><div class="icon">🎨</div><p>Photo Edit</p></div>
+<div class="card"><div class="icon">🎬</div><p>Video Edit</p></div>
+<div class="card"><div class="icon">📱</div><p>Mobile Se Coding</p></div>
+</div>
+
+<h2>Tools I Use</h2>
+<div class="grid">
+<div class="card"><div style="width:42px;height:42px;margin:auto;background:#000;border:2px solid #00ff88;border-radius:8px;color:#00ff88;font-weight:bold;line-height:42px">&gt;_</div><p>Termux</p></div>
+<div class="card"><img src="https://cdn.simpleicons.org/vercel/white"><p>Vercel</p></div>
+<div class="card"><img src="https://cdn.simpleicons.org/github/white"><p>GitHub</p></div>
+<div class="card"><div style="width:42px;height:42px;margin:auto;background:linear-gradient(135deg,#00c4cc,#7d2ae8);border-radius:50%;color:#fff;font-weight:bold;font-size:24px;line-height:42px">C</div><p>Canva</p></div>
+</div>
+
+<h2>Interests</h2>
+<div class="grid">
+<div class="card"><div class="icon">🎵</div><p>Music</p></div>
+<div class="card"><div class="icon">🏏</div><p>Cricket</p></div>
+<div class="card"><div class="icon">🎬</div><p>Movies</p></div>
+<div class="card"><div class="icon">✈️</div><p>Travel</p></div>
+</div>
+
+<h2>Currently Learning</h2>
+<div class="grid">
+<div class="card"><img src="https://cdn.simpleicons.org/javascript"><p>JavaScript</p></div>
+<div class="card"><img src="https://cdn.simpleicons.org/python"><p>Python</p></div>
+<div class="card"><img src="https://cdn.simpleicons.org/react"><p>React</p></div>
+<div class="card"><img src="https://cdn.simpleicons.org/html5"><p>HTML</p></div>
+</div>
+
+<h2>My Setup</h2>
+<div class="grid">
+<div class="card"><div class="icon">📱</div><p>Phone</p></div>
+<div class="card"><div class="icon">💻</div><p>Laptop</p></div>
+<div class="card"><div class="icon">🎧</div><p>Earbuds</p></div>
+<div class="card"><div class="icon">⌚</div><p>Watch</p></div>
+</div>
+
+<h2>Favourite Apps</h2>
+<div class="grid">
+<div class="card"><img src="https://cdn.simpleicons.org/youtube"><p>YouTube</p></div>
+<div class="card"><img src="https://cdn.simpleicons.org/instagram"><p>Instagram</p></div>
+<div class="card"><img src="https://cdn.simpleicons.org/spotify"><p>Spotify</p></div>
+<div class="card"><img src="https://cdn.simpleicons.org/whatsapp"><p>WhatsApp</p></div>
+<div class="card"><img src="https://cdn.simpleicons.org/googlechrome"><p>Chrome</p></div>
+<div class="card"><img src="https://cdn.simpleicons.org/telegram"><p>Telegram</p></div>
+</div>
+</section>
+<script id="move-welcome">
+function moveWelcome(){
+ let els=[...document.querySelectorAll('div,section,h1,h2,p')].filter(e=>/welcome to my portfolio/i.test(e.textContent)&&e.textContent.trim().length<200);
+ if(!els.length) return;
+ let el=els[els.length-1];
+ if(document.body.firstElementChild!==el) document.body.prepend(el);
+}
+moveWelcome(); setTimeout(moveWelcome,500);
+</script><script id="hide-old-welcome">
+function fixWelcome(){
+ let top=document.getElementById('top-welcome');
+ if(top && document.body.firstElementChild!==top) document.body.prepend(top);
+ document.querySelectorAll('div,section,h1,h2,p,span').forEach(e=>{
+  if(e.id!='top-welcome' && !e.contains(top) && /welcome to my portfolio/i.test(e.textContent) && e.textContent.trim().length<200) e.remove();
+ });
+}
+fixWelcome(); setInterval(fixWelcome,500);
+</script><script id="move-arnab-card">
+function moveCard(){
+ let els=[...document.querySelectorAll('div,section,a')].filter(e=>/ARNAB DAS/i.test(e.textContent)&&/click karke dekho/i.test(e.textContent)&&e.querySelector('img')&&e.textContent.trim().length<100);
+ if(!els.length) return;
+ let card=els[0];
+ let skills=document.getElementById('extra-sections');
+ if(skills && skills.previousElementSibling!==card) skills.before(card);
+}
+moveCard(); setInterval(moveCard,500);
+</script><script id="remove-terminal-text">
+function cleanText(){
+ document.querySelectorAll('div,p,span,li,pre').forEach(e=>{
+  let t=e.textContent.trim();
+  if(t.length<200 && (/live running/i.test(t) || /^>?\s*used\s*:/i.test(t) || /used:\s*java/i.test(t))) e.remove();
+ });
+}
+cleanText(); setInterval(cleanText,500);
+</script><script id="fix-telemetry">
+function fixT(){
+ let w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;
+ while(n=w.nextNode()){ if(/live telemetry/i.test(n.nodeValue)) n.nodeValue=n.nodeValue.replace(/live\s+/i,''); }
+}
+fixT(); setInterval(fixT,500);
+</script><script id="fix-clock">
+function tick(){
+ let t=new Date().toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit',second:'2-digit'});
+ let els=[...document.querySelectorAll('div,p,span,h1,h2,h3')].filter(e=>/^Time:/.test(e.textContent.trim())&&e.textContent.trim().length<25);
+ if(els.length) els[els.length-1].textContent='Time: '+t;
+ document.querySelectorAll('div,p,span,pre').forEach(e=>{
+  if(e.children.length==0 && /cat > .*\.html/.test(e.textContent)) e.remove();
+ });
+}
+tick(); setInterval(tick,1000);
+</script><section id="llm-section" style="max-width:900px;margin:30px auto;padding:0 16px;font-family:sans-serif"><h2 style="color:#fff">LLMs, RAG and Agentic Systems</h2><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px"><div style="background:#1a1a1a;border:1px solid #333;border-radius:14px;padding:16px 10px;text-align:center"><div style="width:42px;height:42px;margin:auto;border-radius:10px;background:#10a37f;color:#fff;font-weight:bold;line-height:42px">AI</div><p style="color:#fff">ChatGPT</p></div><div style="background:#1a1a1a;border:1px solid #333;border-radius:14px;padding:16px 10px;text-align:center"><div style="width:42px;height:42px;margin:auto;border-radius:10px;background:#d97757;color:#fff;font-weight:bold;line-height:42px">Cl</div><p style="color:#fff">Claude</p></div><div style="background:#1a1a1a;border:1px solid #333;border-radius:14px;padding:16px 10px;text-align:center"><div style="width:42px;height:42px;margin:auto;border-radius:10px;background:#4285f4;color:#fff;font-weight:bold;line-height:42px">Ge</div><p style="color:#fff">Gemini</p></div><div style="background:#1a1a1a;border:1px solid #333;border-radius:14px;padding:16px 10px;text-align:center"><div style="width:42px;height:42px;margin:auto;border-radius:10px;background:#0467df;color:#fff;font-weight:bold;line-height:42px">Ll</div><p style="color:#fff">Llama</p></div><div style="background:#1a1a1a;border:1px solid #333;border-radius:14px;padding:16px 10px;text-align:center"><div style="width:42px;height:42px;margin:auto;border-radius:10px;background:#e6b800;color:#fff;font-weight:bold;line-height:42px">HF</div><p style="color:#fff">Hugging Face</p></div><div style="background:#1a1a1a;border:1px solid #333;border-radius:14px;padding:16px 10px;text-align:center"><div style="width:42px;height:42px;margin:auto;border-radius:10px;background:#1c3c3c;color:#fff;font-weight:bold;line-height:42px">LC</div><p style="color:#fff">LangChain</p></div><div style="background:#1a1a1a;border:1px solid #333;border-radius:14px;padding:16px 10px;text-align:center"><div style="width:42px;height:42px;margin:auto;border-radius:10px;background:#333;color:#fff;font-weight:bold;line-height:42px">Ol</div><p style="color:#fff">Ollama</p></div><div style="background:#1a1a1a;border:1px solid #333;border-radius:14px;padding:16px 10px;text-align:center"><div style="width:42px;height:42px;margin:auto;border-radius:10px;background:#0e4a4a;color:#fff;font-weight:bold;line-height:42px">Pc</div><p style="color:#fff">Pinecone</p></div><div style="background:#1a1a1a;border:1px solid #333;border-radius:14px;padding:16px 10px;text-align:center"><div style="width:42px;height:42px;margin:auto;border-radius:10px;background:#ff6a00;color:#fff;font-weight:bold;line-height:42px">Ch</div><p style="color:#fff">Chroma</p></div><div style="background:#1a1a1a;border:1px solid #333;border-radius:14px;padding:16px 10px;text-align:center"><div style="width:42px;height:42px;margin:auto;border-radius:10px;background:#ff5a5f;color:#fff;font-weight:bold;line-height:42px">Cr</div><p style="color:#fff">CrewAI</p></div><div style="background:#1a1a1a;border:1px solid #333;border-radius:14px;padding:16px 10px;text-align:center"><div style="width:42px;height:42px;margin:auto;border-radius:10px;background:#0078d4;color:#fff;font-weight:bold;line-height:42px">AG</div><p style="color:#fff">AutoGen</p></div><div style="background:#1a1a1a;border:1px solid #333;border-radius:14px;padding:16px 10px;text-align:center"><div style="width:42px;height:42px;margin:auto;border-radius:10px;background:#7d2ae8;color:#fff;font-weight:bold;line-height:42px">RAG</div><p style="color:#fff">RAG</p></div></div></section><style id="four-grid">
+#extra-sections,#hack-tools,#llm-section,#rooted-apks,#root-apps{padding:0 8px!important}
+#extra-sections .grid,#hack-tools .grid,#llm-section>div,#rooted-apks>div,#root-apps>div{display:grid!important;grid-template-columns:repeat(4,1fr)!important;gap:6px!important}
+#extra-sections .card,#hack-tools .card,#llm-section>div>div,#rooted-apks>div>div,#root-apps>div>div{padding:8px 2px!important;width:auto!important;min-width:0!important}
+#extra-sections .card p,#hack-tools .card p,#llm-section p,#rooted-apks p,#root-apps p{font-size:10px!important;margin:4px 0 0!important}
+#extra-sections .card img,#hack-tools .card img{width:26px!important;height:26px!important}
+#extra-sections .icon{font-size:22px!important;line-height:26px!important}
+#llm-section>div>div>div,#rooted-apks>div>div>div{width:30px!important;height:30px!important;line-height:30px!important;font-size:12px!important}
+</style><script id="apk-click">
+document.querySelectorAll('#extra-sections .card,#hack-tools .card,#llm-section>div>div,#rooted-apks>div>div,#root-apps>div>div').forEach(function(el){
+ el.style.cursor='pointer';
+ el.onclick=function(){
+  var name=el.innerText.trim().split('\n').pop().trim();
+  window.open('https://apkpure.com/search?q='+encodeURIComponent(name+' apk'),'_blank');
+ };
+});
+</script><style id="card-fix">
+#extra-sections .grid,#hack-tools .grid,#llm-section>div,#rooted-apks>div,#root-apps>div{justify-items:stretch!important;align-items:stretch!important}
+#extra-sections .card,#hack-tools .card,#llm-section>div>div,#rooted-apks>div>div,#root-apps>div>div{width:100%!important;box-sizing:border-box!important;min-height:82px!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important}
+</style><script id="social-click">
+var links={Instagram:'https://instagram.com/arnabdas_789',Facebook:'https://facebook.com/search/top?q=arnabdas_789',GitHub:'https://github.com/search?q=arnabdas_789&type=users',LinkedIn:'https://linkedin.com/search/results/all/?keywords=arnabdas_789',X:'https://x.com/search?q=arnabdas_789',Twitter:'https://x.com/search?q=arnabdas_789',YouTube:'https://youtube.com/results?search_query=arnabdas_789',Telegram:'https://t.me/arnabdas_789',WhatsApp:'https://wa.me/'};
+document.querySelectorAll('.card').forEach(function(el){
+ var n=el.innerText.trim().split('\n').pop().trim();
+ if(links[n]){el.style.cursor='pointer';el.onclick=function(){window.open(links[n],'_blank')}}
+});
+</script><section id="backend-section" style="max-width:900px;margin:30px auto;padding:0 8px;font-family:sans-serif"><h2 style="color:#fff;font-size:20px">Backend Engineering, APIs &amp; Databases</h2><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px"><div onclick="window.open('https://www.google.com/search?q=Node.js','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#339933;color:#fff;font-weight:bold;font-size:12px;line-height:30px">No</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Node.js</p></div><div onclick="window.open('https://www.google.com/search?q=Express','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#333333;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Ex</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Express</p></div><div onclick="window.open('https://www.google.com/search?q=Django','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#092e20;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Dj</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Django</p></div><div onclick="window.open('https://www.google.com/search?q=Flask','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#000000;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Fl</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Flask</p></div><div onclick="window.open('https://www.google.com/search?q=FastAPI','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#009688;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Fa</div><p style="color:#fff;font-size:10px;margin:6px 0 0">FastAPI</p></div><div onclick="window.open('https://www.google.com/search?q=Spring Boot','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#6db33f;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Sp</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Spring Boot</p></div><div onclick="window.open('https://www.google.com/search?q=MySQL','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#4479a1;color:#fff;font-weight:bold;font-size:12px;line-height:30px">My</div><p style="color:#fff;font-size:10px;margin:6px 0 0">MySQL</p></div><div onclick="window.open('https://www.google.com/search?q=PostgreSQL','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#336791;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Pg</div><p style="color:#fff;font-size:10px;margin:6px 0 0">PostgreSQL</p></div><div onclick="window.open('https://www.google.com/search?q=MongoDB','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#47a248;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Mo</div><p style="color:#fff;font-size:10px;margin:6px 0 0">MongoDB</p></div><div onclick="window.open('https://www.google.com/search?q=Redis','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#dc382d;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Re</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Redis</p></div><div onclick="window.open('https://www.google.com/search?q=Firebase','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#ffca28;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Fb</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Firebase</p></div><div onclick="window.open('https://www.google.com/search?q=Postman','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#ff6c37;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Pm</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Postman</p></div></div></section><section id="devops-section" style="max-width:900px;margin:30px auto;padding:0 8px;font-family:sans-serif"><h2 style="color:#fff;font-size:20px">DevOps, MLOps &amp; Software Quality</h2><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px"><div onclick="window.open('https://www.google.com/search?q=Docker','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#2496ed;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Do</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Docker</p></div><div onclick="window.open('https://www.google.com/search?q=Kubernetes','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#326ce5;color:#fff;font-weight:bold;font-size:12px;line-height:30px">K8</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Kubernetes</p></div><div onclick="window.open('https://www.google.com/search?q=GitHub Actions','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#2088ff;color:#fff;font-weight:bold;font-size:12px;line-height:30px">GA</div><p style="color:#fff;font-size:10px;margin:6px 0 0">GitHub Actions</p></div><div onclick="window.open('https://www.google.com/search?q=Jenkins','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#d24939;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Je</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Jenkins</p></div><div onclick="window.open('https://www.google.com/search?q=AWS','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#ff9900;color:#fff;font-weight:bold;font-size:12px;line-height:30px">AWS</div><p style="color:#fff;font-size:10px;margin:6px 0 0">AWS</p></div><div onclick="window.open('https://www.google.com/search?q=Azure','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#0078d4;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Az</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Azure</p></div><div onclick="window.open('https://www.google.com/search?q=Google Cloud','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#4285f4;color:#fff;font-weight:bold;font-size:12px;line-height:30px">GC</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Google Cloud</p></div><div onclick="window.open('https://www.google.com/search?q=Terraform','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#7b42bc;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Tf</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Terraform</p></div><div onclick="window.open('https://www.google.com/search?q=MLflow','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#0194e2;color:#fff;font-weight:bold;font-size:12px;line-height:30px">ML</div><p style="color:#fff;font-size:10px;margin:6px 0 0">MLflow</p></div><div onclick="window.open('https://www.google.com/search?q=Airflow','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#017cee;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Af</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Airflow</p></div><div onclick="window.open('https://www.google.com/search?q=Selenium','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#43b02a;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Se</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Selenium</p></div><div onclick="window.open('https://www.google.com/search?q=Pytest','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#0a9edc;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Py</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Pytest</p></div></div></section><section id="cyber-section" style="max-width:900px;margin:30px auto;padding:0 8px;font-family:sans-serif"><h2 style="color:#fff;font-size:20px">Cybersecurity, Systems &amp; Performance</h2><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px"><div onclick="window.open('https://www.google.com/search?q=Kali Linux','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#557c94;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Ka</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Kali Linux</p></div><div onclick="window.open('https://www.google.com/search?q=Wireshark','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#1679a7;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Wi</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Wireshark</p></div><div onclick="window.open('https://www.google.com/search?q=Nmap','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#2e5a88;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Nm</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Nmap</p></div><div onclick="window.open('https://www.google.com/search?q=Metasploit','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#2596cd;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Ms</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Metasploit</p></div><div onclick="window.open('https://www.google.com/search?q=Burp Suite','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#ff6633;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Bu</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Burp Suite</p></div><div onclick="window.open('https://www.google.com/search?q=OWASP','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#000000;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Ow</div><p style="color:#fff;font-size:10px;margin:6px 0 0">OWASP</p></div><div onclick="window.open('https://www.google.com/search?q=Linux','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#333333;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Li</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Linux</p></div><div onclick="window.open('https://www.google.com/search?q=Bash','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#4eaa25;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Ba</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Bash</p></div><div onclick="window.open('https://www.google.com/search?q=Networking','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#0078d4;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Ne</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Networking</p></div><div onclick="window.open('https://www.google.com/search?q=Cryptography','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#7d2ae8;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Cr</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Cryptography</p></div><div onclick="window.open('https://www.google.com/search?q=Ethical Hacking','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#e91e63;color:#fff;font-weight:bold;font-size:12px;line-height:30px">EH</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Ethical Hacking</p></div><div onclick="window.open('https://www.google.com/search?q=Performance','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#00bfa5;color:#fff;font-weight:bold;font-size:12px;line-height:30px">Pf</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Performance</p></div></div></section><section id="research-section" style="max-width:900px;margin:30px auto;padding:0 8px;font-family:sans-serif"><h2 style="color:#fff;font-size:20px">Research Interests</h2><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px"><div onclick="window.open('https://www.google.com/search?q=LLMs+research','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#10a37f;color:#fff;font-weight:bold;font-size:11px;line-height:30px">LLM</div><p style="color:#fff;font-size:10px;margin:6px 0 0">LLMs</p></div><div onclick="window.open('https://www.google.com/search?q=RAG+research','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#7d2ae8;color:#fff;font-weight:bold;font-size:11px;line-height:30px">RAG</div><p style="color:#fff;font-size:10px;margin:6px 0 0">RAG</p></div><div onclick="window.open('https://www.google.com/search?q=Agentic AI+research','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#ff6a00;color:#fff;font-weight:bold;font-size:11px;line-height:30px">Ag</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Agentic AI</p></div><div onclick="window.open('https://www.google.com/search?q=Machine Learning+research','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#4285f4;color:#fff;font-weight:bold;font-size:11px;line-height:30px">ML</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Machine Learning</p></div><div onclick="window.open('https://www.google.com/search?q=Deep Learning+research','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#e91e63;color:#fff;font-weight:bold;font-size:11px;line-height:30px">DL</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Deep Learning</p></div><div onclick="window.open('https://www.google.com/search?q=NLP+research','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#009688;color:#fff;font-weight:bold;font-size:11px;line-height:30px">NLP</div><p style="color:#fff;font-size:10px;margin:6px 0 0">NLP</p></div><div onclick="window.open('https://www.google.com/search?q=Computer Vision+research','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#3f51b5;color:#fff;font-weight:bold;font-size:11px;line-height:30px">CV</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Computer Vision</p></div><div onclick="window.open('https://www.google.com/search?q=Data Science+research','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#150458;color:#fff;font-weight:bold;font-size:11px;line-height:30px">DS</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Data Science</p></div><div onclick="window.open('https://www.google.com/search?q=Cybersecurity+research','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#e91e63;color:#fff;font-weight:bold;font-size:11px;line-height:30px">Cy</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Cybersecurity</p></div><div onclick="window.open('https://www.google.com/search?q=Backend Systems+research','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#339933;color:#fff;font-weight:bold;font-size:11px;line-height:30px">Be</div><p style="color:#fff;font-size:10px;margin:6px 0 0">Backend Systems</p></div><div onclick="window.open('https://www.google.com/search?q=MLOps+research','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#0194e2;color:#fff;font-weight:bold;font-size:11px;line-height:30px">MO</div><p style="color:#fff;font-size:10px;margin:6px 0 0">MLOps</p></div><div onclick="window.open('https://www.google.com/search?q=AI Safety+research','_blank')" style="background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:10px 2px;text-align:center;cursor:pointer;min-height:82px;box-sizing:border-box"><div style="width:30px;height:30px;margin:auto;border-radius:8px;background:#f44336;color:#fff;font-weight:bold;font-size:11px;line-height:30px">AI</div><p style="color:#fff;font-size:10px;margin:6px 0 0">AI Safety</p></div></div></section><section id="boot-img" style="max-width:900px;margin:20px auto;padding:0 8px;text-align:center"><img src="boot.webp" style="width:100%;border-radius:16px;border:1px solid #00ff8855;box-shadow:0 0 20px #00ff8833"></section><!--anim--><style>body{background:#050505!important}h1,h2{color:#00ff88!important;text-shadow:0 0 10px #00ff8866}#mx{position:fixed;inset:0;z-index:-1;opacity:.4;pointer-events:none}</style><canvas id="mx"></canvas><script>
+let c=document.getElementById('mx'),x=c.getContext('2d');c.width=innerWidth;c.height=innerHeight;
+let d=Array(Math.floor(innerWidth/16)).fill(1),s='01<>/{}();$#';
+setInterval(()=>{x.fillStyle='rgba(0,0,0,.08)';x.fillRect(0,0,c.width,c.height);x.fillStyle='#00ff88';x.font='14px monospace';d.forEach((y,i)=>{x.fillText(s[Math.random()*s.length|0],i*16,y*16);d[i]=y*16>c.height&&Math.random()>.98?0:y+1})},50);
+</script><!--/anim-->
+<section style="text-align:center;padding:30px 15px;background:#000"><h2 style="color:#00ff88;font-family:monospace">▶ MAGISK EDIT DEMO</h2><video src="demo.mp4" controls autoplay muted loop playsinline style="width:100%;max-width:420px;border:2px solid #00ff88;border-radius:16px"></video></section></body></html>
+cat > live.html << 'EOF'
+<h2>🟢</h2><p>Time: <span id="clock"></span></p><p>Status: <b style="color:#3ddc84">● Online Now</b></p><img src="https://github-readme-stats.vercel.app/api?username=arnabdas789&show_icons=true&theme=dark"><br><script>setInterval(()=>{document.getElementById('clock').innerText=new Date().toLocaleTimeString()},1000)</script>
+<div style="background:#161b22;border-radius:15px;padding:15px;margin:15px 0;text-align:left"><div style="display:flex;align-items:center;gap:10px"><img src="https://files.catbox.moe/1i38it.jpg" style="width:60px;height:60px;border-radius:50%;border:2px solid #fff;object-fit:cover"><div><b>Arnab Das - AI</b> <span style="color:#3ddc84">● Online</span><br><span style="font-size:12px">Arnab ki photo se bana AI</span></div></div><div id="chat2" style="background:#0d1117;padding:10px;border-radius:10px;height:140px;overflow:auto;margin-top:10px"><p><b>Arnab AI:</b> Hi! Main Arnab hu 😎 Meri photo se bana AI hu. Pucho kuch bhi!</p></div><input id="q2" placeholder="Arnab se pucho..." style="padding:10px;width:65%;border-radius:10px;border:none;margin-top:10px"><button onclick="ask2()" style="padding:10px;background:#fff;color:#000;border-radius:10px">Send</button><script>function ask2(){let i=document.getElementById('q2').value.toLowerCase();let c=document.getElementById('chat2');let r="Main Arnab hu! Arnab Das ka AI version hu, meri hi photo se bana hu.";if(i.includes("hi")||i.includes("hello")||i.includes("hey"))r="Heyy! Kaise ho? Main Arnab AI hu, Arnab ki photo wala!";else if(i.includes("kaun")||i.includes("tum"))r="Main Arnab Das hu! Web Designer hu, Insta @arnabdas_789";else if(i.includes("insta"))r="Mera Insta: @arnabdas_789 - Follow kar lo!";else if(i.includes("github"))r="Mera GitHub: github.com/arnabdas789";else if(i.includes("photo")||i.includes("pic"))r="Ye photo meri hi hai! Acchi lagi kya?";else if(i.includes("kaisa")||i.includes("kese"))r="Main mast hu! Tum batao?";else if(i.includes("love")||i.includes("pyar"))r="Aww! Arnab ko bhi tumse baat karke accha laga!";c.innerHTML+="<p><b>Tum:</b> "+i+"</p><p><b>Arnab AI:</b> "+r+"</p>";document.getElementById('q2').value="";c.scrollTop=c.scrollHeight;}</script></div>
+<div style="background:#161b22;border-radius:15px;padding:15px;margin:15px 0"><h2>🎂 Arnab Live Age</h2><p><b>Born Date:</b> 29/11/2002</p><p id="age" style="font-size:20px;font-weight:bold;color:#3ddc84">Loading...</p><p id="bday"></p><script>function updateAge(){let b=new Date(2002,10,29);let n=new Date();let diff=n-b;let y=Math.floor(diff/(1000*60*60*24*365.25));let d=Math.floor(diff/(1000*60*60*24))%365;let h=n.getHours();let m=n.getMinutes();let s=n.getSeconds();document.getElementById('age').innerText=y+" Years, "+d+" Days, "+h+"h : "+m+"m : "+s+"s";let next=new Date(n.getFullYear(),10,29);if(next<n)next.setFullYear(n.getFullYear()+1);let left=Math.ceil((next-n)/(1000*60*60*24));document.getElementById('bday').innerText="🎉 Next Birthday me: "+left+" din baki hai!";}setInterval(updateAge,1000);updateAge();</script></div>
+<div style="background:#161b22;border-radius:15px;padding:15px;margin:15px 0;text-align:left"><h2>☕ Live Used - JAVA</h2><p><span style="background:#f89820;color:#000;padding:6px 12px;border-radius:6px;font-weight:bold">JAVA</span> <span style="background:#5382a1;padding:6px 12px;border-radius:6px;font-weight:bold">RUNNING</span></p><div style="background:#0d1117;padding:10px;border-radius:10px;font-family:monospace;text-align:left;color:#3ddc84">public class Arnab {<br>&nbsp;&nbsp;public static void main(String[] args) {<br>&nbsp;&nbsp;&nbsp;&nbsp;System.out.println("Hi! Main Arnab Das hu!");<br>&nbsp;&nbsp;&nbsp;&nbsp;System.out.println("Born: 29/11/2002");<br>&nbsp;&nbsp;&nbsp;&nbsp;System.out.println("Mera photo se bana AI hu!");<br>&nbsp;&nbsp;}<br>}</div><p id="javAlive" style="color:#3ddc84">Output: Hi! Main Arnab Das hu!</p><script>let msgs=["Output: Hi! Main Arnab Das hu!","Output: Born: 29/11/2002","Output: Mera photo se bana AI hu!","Output: JAVA Running..."];let ji=0;setInterval(()=>{document.getElementById('javAlive').innerText=msgs[ji];ji=(ji+1)%msgs.length},2000)</script></div>
+<div style="background:#000;border-radius:15px;padding:15px;margin:15px auto;max-width:480px;color:#fff;text-align:center">
+<h2>🎵 Music</h2>
+<section style="max-width:480px;margin:20px auto;padding:18px;background:linear-gradient(180deg,#3a3a3a,#121212);border-radius:24px;color:#fff;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.5)">
+<div style="letter-spacing:3px;font-size:12px;color:#1DB954;font-weight:bold">● NOW PLAYING</div>
+<iframe src="https://open.spotify.com/embed/track/0uXloe6kHUuHA9GlCkVXtE" width="100%" height="352" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" style="border-radius:18px;margin-top:12px"></iframe>
+<div style="color:#aaa;font-size:13px;margin-top:10px">Spotify pe sun raha hai 🎧</div>
+</section>
+<br><br>
+<input id="slink" placeholder="Dusra gaana: Spotify link paste karo" style="padding:10px;width:85%;border-radius:10px;border:0">
+<br><button onclick="spotifyPlay()" style="background:#1db954;color:#fff;border:0;padding:10px 18px;border-radius:20px;margin-top:8px;font-weight:bold">Gaana Change Karo</button>
+</div>
+<script>
+function spotifyPlay(){let v=document.getElementById('slink').value;let m=v.match(/(track|album|playlist)\/([A-Za-z0-9]+)/);if(!m){alert('Sahi Spotify link paste karo');return;}document.getElementById('splayer').src='https://open.spotify.com/embed/'+m[1]+'/'+m[2];}
+</script>
+
+
+
+
+<section id="coffee" style="text-align:center;padding:25px 15px;background:#161b22;border-radius:20px;margin:20px 15px;color:#fff">
+<h2>Connect With Me</h2>
+<a href="https://wa.me/916291442697" target="_blank" style="display:inline-block;margin:10px;color:#fff;text-decoration:none"><img src="https://cdn.simpleicons.org/whatsapp/25D366" width="45"><br><a href="https://wa.me/916291442697" target="_blank" style="color:inherit;text-decoration:none">WhatsApp</a></a>
+<a href="https://instagram.com/arnabdas_789" target="_blank" style="display:inline-block;margin:10px;color:#fff;text-decoration:none"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="45"><br><a href="https://instagram.com/arnabdas_789" target="_blank" style="color:inherit;text-decoration:none">Instagram</a></a>
+<a href="https://github.com/arnabdas789" target="_blank" style="display:inline-block;margin:10px;color:#fff;text-decoration:none"><br><a href="https://github.com/arnabdas789" target="_blank" style="color:inherit;text-decoration:none">GitHub</a></a>
+<h2 style="margin-top:25px">Buy Arnab a Coffee ☕</h2>
+<a href="upi://pay?pa=das742811@oksbi&pn=Arnab%20Das&am=20&cu=INR" style="display:inline-block;background:#FFDD00;color:#000;padding:12px 18px;border-radius:15px;text-decoration:none;font-weight:bold;margin:5px">₹20</a>
+<a href="upi://pay?pa=das742811@oksbi&pn=Arnab%20Das&am=50&cu=INR" style="display:inline-block;background:#FFDD00;color:#000;padding:12px 18px;border-radius:15px;text-decoration:none;font-weight:bold;margin:5px">₹50</a>
+<a href="upi://pay?pa=das742811@oksbi&pn=Arnab%20Das&am=100&cu=INR" style="display:inline-block;background:#FFDD00;color:#000;padding:12px 18px;border-radius:15px;text-decoration:none;font-weight:bold;margin:5px">₹100</a>
+<a href="upi://pay?pa=das742811@oksbi&pn=Arnab%20Das&cu=INR" style="display:block;background:#fff;color:#000;padding:12px;border-radius:15px;text-decoration:none;font-weight:bold;margin:10px auto;max-width:320px"><img src="https://cdn.simpleicons.org/googlepay/4285F4" width="22" style="vertical-align:middle"> GPay</a>
+<a href="upi://pay?pa=das742811@oksbi&pn=Arnab%20Das&cu=INR" style="display:block;background:#5f259f;color:#fff;padding:12px;border-radius:15px;text-decoration:none;font-weight:bold;margin:10px auto;max-width:320px"><img src="https://cdn.simpleicons.org/phonepe/ffffff" width="22" style="vertical-align:middle"> PhonePe</a>
+<a href="upi://pay?pa=das742811@oksbi&pn=Arnab%20Das&cu=INR" style="display:block;background:#002e6e;color:#fff;padding:12px;border-radius:15px;text-decoration:none;font-weight:bold;margin:10px auto;max-width:320px"><img src="https://cdn.simpleicons.org/paytm/ffffff" width="22" style="vertical-align:middle"> Paytm</a>
+<p style="color:#888;font-size:13px">UPI: das742811@oksbi</p>
+<div style="margin-top:15px">
+<span style="display:inline-block;margin:8px"><img src="https://cdn.simpleicons.org/kofi/FF5E5B" width="35"><br><small>Ko-fi</small></span>
+<span style="display:inline-block;margin:8px"><img src="https://cdn.simpleicons.org/paypal/ffffff" width="35"><br><small>PayPal</small></span>
+<span style="display:inline-block;margin:8px"><img src="https://cdn.simpleicons.org/patreon/ffffff" width="35"><br><small>Patreon</small></span>
+</div>
+</section>
+<section style="text-align:center;padding:25px 15px;margin:20px 15px;background:#0d1117;border:1px solid #1f6feb;border-radius:20px;color:#fff;box-shadow:0 0 25px rgba(31,111,235,.4)">
+<h2>🖥️ Operating Systems ⚙️</h2>
+<p style="color:#8b949e">operating systems i have worked with</p>
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:420px;margin:auto">
+<div style="border:1px solid #30363d;border-radius:15px;padding:15px"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" width="45"><br><b>Microsoft <a href="https://www.microsoft.com/windows" target="_blank" style="color:inherit;text-decoration:none"><a href="https://www.microsoft.com/windows" target="_blank" style="color:inherit;text-decoration:none">Windows</a></a></b></div>
+<div style="border:1px solid #30363d;border-radius:15px;padding:15px"><img src="https://cdn.simpleicons.org/linux/FCC624" width="45"><br><b><a href="https://www.linux.org" target="_blank" style="color:inherit;text-decoration:none"><a href="https://www.linux.org" target="_blank" style="color:inherit;text-decoration:none">Linux</a></a></b></div>
+<div style="border:1px solid #30363d;border-radius:15px;padding:15px"><img src="https://cdn.simpleicons.org/kalilinux/557C94" width="45"><br><b>Kali <a href="https://www.linux.org" target="_blank" style="color:inherit;text-decoration:none"><a href="https://www.linux.org" target="_blank" style="color:inherit;text-decoration:none">Linux</a></a></b></div>
+<div style="border:1px solid #30363d;border-radius:15px;padding:15px"><img src="https://cdn.simpleicons.org/archlinux/1793D1" width="45"><br><b>Arch <a href="https://www.linux.org" target="_blank" style="color:inherit;text-decoration:none"><a href="https://www.linux.org" target="_blank" style="color:inherit;text-decoration:none">Linux</a></a></b></div>
+</div>
+<div style="height:2px;background:linear-gradient(90deg,#1f6feb,#f778ba,#1f6feb);margin:25px 0"></div>
+<h2>Telemetry</h2>
+<img src="https://github-readme-stats.vercel.app/api?username=arnabdas789&show_icons=true&theme=tokyonight&hide_border=true" style="width:100%;max-width:420px;border-radius:15px">
+<img src="https://streak-stats.demolab.com?user=arnabdas789&theme=tokyonight&hide_border=true" style="width:100%;max-width:420px;border-radius:15px;margin-top:10px">
+</section>
+<section style="margin:20px 15px;background:#0a1628;border-radius:15px;overflow:hidden;color:#d4af37;text-shadow:0 0 8px #d4af37;font-family:monospace;box-shadow:0 10px 30px rgba(0,0,0,.5)">
+<div style="background:#12294d;padding:10px 15px;text-align:center;position:relative">
+<span style="position:absolute;left:15px">🔴 🟡 🟢</span>
+<small>arnab@profile: ~/profile</small>
+</div>
+<div id="term" style="padding:20px;min-height:130px;font-size:15px;line-height:1.8;white-space:pre-wrap"></div>
+</section>
+<script>
+let lines=["$ whoami","arnab das: developer, music lover, tech tinkerer","$ location","Ula, West Bengal, India 📍","$ cat about.txt","coding seekh raha hu, website bana raha hu...","$ ls skills/","html  css  javascript  python  termux  vercel","$ ls os/","windows  linux  kali  arch","$ ping google.com","reply from google: time=12ms ✓","$ sudo make_coffee","permission granted ☕ coffee ready!","$ play music","spotify chal raha hai 🎧","$ status","system online... sab badhiya hai 🚀","ACCESS GRANTED ✓"];
+let t=document.getElementById('term'),li=0,ci=0;
+function type(){
+ if(li>=lines.length){setTimeout(()=>{t.innerHTML='';li=0;ci=0;type()},4000);return}
+ if(ci<lines[li].length){t.innerHTML+=lines[li][ci++];setTimeout(type,45)}
+ else{t.innerHTML+='\n';li++;ci=0;setTimeout(type,500)}
+}
+type();
+</script>
+
+<div style="text-align:center;margin:25px 15px">
+<a href="/portfolio2.html" style="display:flex;align-items:center;gap:16px;max-width:520px;margin:20px auto;padding:18px;background:linear-gradient(135deg,#111,#1a1a1a);border-radius:24px;text-decoration:none;animation:liveborder 3s linear infinite">
+<img src="arnab.jpg" style="width:72px;height:72px;border-radius:50%;object-fit:cover;flex-shrink:0">
+<div style="text-align:left">
+<div style="color:#d4af37;font-size:15px;font-weight:bold;letter-spacing:1px">WELCOME TO MY PORTFOLIO ACCOUNT</div>
+<div style="color:#fff;font-size:28px;font-weight:bold;margin-top:4px">ARNAB DAS</div>
+<div style="color:#d4af37;font-size:14px">Click karke dekho</div>
+</div>
+</a></div><style>
+@keyframes liveborder{
+0%{box-shadow:0 0 0 3px #d4af37,0 0 35px #d4af37}
+33%{box-shadow:0 0 0 3px #f5d76e,0 0 35px #f5d76e}
+66%{box-shadow:0 0 0 3px #b8860b,0 0 35px #b8860b}
+100%{box-shadow:0 0 0 3px #d4af37,0 0 35px #d4af37}}
+.liveborder{animation:liveborder 3s linear infinite}
+</style><style id="nice-text">
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@300;400;600&display=swap');
+*{font-family:'Inter',sans-serif!important}
+body{background:#050505!important;color:#cfcfcf!important;line-height:1.7}
+h1,h2{font-family:'Oswald',sans-serif!important;font-weight:600!important;text-transform:uppercase;letter-spacing:1px;line-height:1.25!important;background:linear-gradient(180deg,#ffffff,#d4af37);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+h1{font-size:34px!important} h2{font-size:26px!important}
+h3{color:#d4af37!important;text-transform:uppercase;letter-spacing:3px;font-size:13px!important}
+p,li,span{color:#bdbdbd;font-size:15px}
+.card,section{background:#0d0d0d!important;border:1px solid rgba(212,175,55,.3)!important;border-radius:20px}
+a{color:#d4af37}
+</style><style id="theme-match">
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@300;400;600&display=swap');
+body{background:#050505!important;color:#cfcfcf!important;font-family:'Inter',sans-serif!important}
+h1,h2{font-family:'Oswald',sans-serif!important;font-weight:600!important;text-transform:uppercase;letter-spacing:1px;color:#f2ead8!important;background:none!important;-webkit-text-fill-color:#f2ead8}
+h3{font-family:'Inter',sans-serif!important;color:#d4af37!important;letter-spacing:4px;text-transform:uppercase;font-size:12px!important}
+p,li,span,div{font-family:'Inter',sans-serif!important;color:#bdbdbd}
+a{color:#d4af37!important}
+button,.btn{background:transparent!important;color:#d4af37!important;border:1px solid #d4af37!important;letter-spacing:2px;text-transform:uppercase}
+.card,section{background:#0d0d0d!important;border-color:rgba(212,175,55,.3)!important}
+</style>
