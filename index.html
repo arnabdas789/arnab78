@@ -237,6 +237,7 @@ cardCode();setInterval(cardCode,800);
 function fixImg(im){
 if(im.dataset.f>3)return;
 im.dataset.f=(+im.dataset.f||0)+1;
+if(im.src.indexOf('github-readme-stats')>-1&&im.dataset.f>=2&&im.src.indexOf('six')<0){im.src=im.src.replace('github-readme-stats.vercel.app','github-readme-stats-six.vercel.app');return;}
 let s=im.src.split('?')[0];
 im.src=im.src+(im.src.indexOf('?')>-1?'&':'?')+'t='+Date.now();
 }
