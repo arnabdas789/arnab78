@@ -11,3 +11,6 @@ Live site: https://arnabdas789.github.io/arnab78/
 
 ## Tech
 HTML, CSS, JavaScript, Python
+
+## My GitHub Stats
+![Arnab GitHub Stats](https://github-readme-stats.vercel.app/api?username=arnabdas789&show_icons=true&theme=tokyonight)
