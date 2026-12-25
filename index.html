@@ -208,16 +208,16 @@ cv.style.cssText='position:absolute;inset:0;width:100%;height:100%;z-index:0;poi
 card.prepend(cv);
 [...card.children].forEach(function(e){if(e!==cv){e.style.position='relative';e.style.zIndex='1'}});
 let x=cv.getContext('2d');let drops=[];
-function size(){cv.width=card.offsetWidth;cv.height=card.offsetHeight;drops=Array(Math.floor(cv.width/16)).fill(0)}
+function size(){cv.width=card.offsetWidth;cv.height=card.offsetHeight;drops=Array(Math.floor(cv.width/24)).fill(0)}
 size();
 setInterval(function(){
-x.fillStyle='rgba(0,0,0,0.18)';x.fillRect(0,0,cv.width,cv.height);
-x.fillStyle='#ffd400';x.font='14px monospace';
-let ch='01{}<>/=;ARNAB';
+x.clearRect(0,0,cv.width,cv.height);
+x.fillStyle='rgba(0,255,136,0.55)';x.font='14px monospace';
+let ch='{}<>/\$#01;';
 drops.forEach(function(y,i){
-x.fillText(ch[Math.floor(Math.random()*ch.length)],i*16,y*16);
+x.fillText(ch[Math.floor(Math.random()*ch.length)],i*24,y*16);
 drops[i]=y*16>cv.height&&Math.random()>0.97?0:y+1});
-},60);
+},90);
 }
 cardCode();setInterval(cardCode,800);
 </script></body></html>
