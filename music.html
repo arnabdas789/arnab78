@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html><head><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Live Music</title>
+<style>body{background:#000;color:#fff;font-family:sans-serif;text-align:center;padding:20px}input{width:90%;padding:12px;border-radius:20px;border:0}button{background:#1db954;color:#fff;border:0;padding:12px 25px;border-radius:20px;margin:10px;font-weight:bold}iframe{width:100%;max-width:500px;height:352px;border:0;border-radius:12px}</style>
+</head><body>
+<h2>🎵 Live Music</h2>
+<p>Zindagi - cefur studio</p>
+<a href="https://open.spotify.com/search/Zindagi%20cefur%20studio" target="_blank"><button>Spotify pe Zindagi Play Karo</button></a>
+<br><br>
+<input id="link" placeholder="Dusre gaane ka Spotify link paste karo">
+<br><button onclick="play()">Play Karo</button>
+<br><iframe id="player" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+<script>
+function play(){
+ let v=document.getElementById('link').value;
+ let m=v.match(/(track|album|playlist)\/([A-Za-z0-9]+)/);
+ if(!m){alert('Sahi Spotify link paste karo');return;}
+ document.getElementById('player').src='https://open.spotify.com/embed/'+m[1]+'/'+m[2];
+}
+</script>
+</body></html>
