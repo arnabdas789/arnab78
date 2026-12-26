@@ -120,24 +120,7 @@ killLive(); setInterval(killLive,1000);
 <div class="card"><img onerror="this.style.display='none'" src="https://cdn.simpleicons.org/telegram"><p>Telegram</p></div>
 </div>
 </section>
-<script id="move-welcome">
-function moveWelcome(){
- let els=[...document.querySelectorAll('div,section,h1,h2,p')].filter(e=>/welcome to my portfolio/i.test(e.textContent)&&e.textContent.trim().length<200);
- if(!els.length) return;
- let el=els[els.length-1];
- if(document.body.firstElementChild!==el) document.body.prepend(el);
-}
-moveWelcome(); setTimeout(moveWelcome,500);
-</script><script id="hide-old-welcome">
-function fixWelcome(){
- let top=document.getElementById('top-welcome');
- if(top && document.body.firstElementChild!==top) document.body.prepend(top);
- document.querySelectorAll('div,section,h1,h2,p,span').forEach(e=>{
-  if(e.id!='top-welcome' && !e.contains(top) && /welcome to my portfolio/i.test(e.textContent) && e.textContent.trim().length<200) e.remove();
- });
-}
-fixWelcome(); setInterval(fixWelcome,500);
-</script><script id="move-arnab-card">
+<script id="move-arnab-card">
 function moveCard(){
  let els=[...document.querySelectorAll('div,section,a')].filter(e=>/ARNAB DAS/i.test(e.textContent)&&/click karke dekho/i.test(e.textContent)&&e.querySelector('img')&&e.textContent.trim().length<100);
  if(!els.length) return;
