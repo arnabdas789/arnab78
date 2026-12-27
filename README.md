@@ -1,26 +1,25 @@
-# Arnab Das
-Web Developer | Kolkata
+<div align="center">
 
-Live site: https://arnabdas789.github.io/arnab78/
+# ⚡ Arnab78
+### My personal website and JavaScript games built with HTML CSS and JavaScript
 
-## Kya banaya hai
-- Games: Tic Tac Toe, Snake, Memory
-- Tools: QR Generator, Calculator, Password Generator
-- Chat aur Drawing apps
-- Auto-fix system
+<p>
+  <a href="https://arnabdas789.github.io/arnab78/"><img src="https://img.shields.io/badge/Live_Demo-Launch-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://img.shields.io/badge/ArnabX_App_Store-Explore-8B5CF6?style=for-the-badge" /></a>
+  <img src="https://img.shields.io/badge/Tech-HTML-0ea5e9?style=for-the-badge" />
+</p>
 
-## Tech
-HTML, CSS, JavaScript, Python
+</div>
 
-## My GitHub Stats
-!![Arnab GitHub Stats](https://github-readme-stats.vercel.app/api?username=arnabdas789&show_icons=true&theme=tokyonight)
+---
 
-## What I Build
-![Web Apps](https://img.shields.io/badge/Web_Apps-075E54?style=for-the-badge)
-![Games](https://img.shields.io/badge/Games-6D28D9?style=for-the-badge)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Automation](https://img.shields.io/badge/Automation-111827?style=for-the-badge)
+### 🚀 Quick Links
+- **Live Web App:** [https://arnabdas789.github.io/arnab78/](https://arnabdas789.github.io/arnab78/)
+- **Source Code:** [https://github.com/arnabdas789/arnab78](https://github.com/arnabdas789/arnab78)
+- **Ecosystem Hub:** [31-Pillar ArnabX Ecosystem](https://github.com/arnabdas789)
 
-## Commits Per Hour
-![Productive Time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=arnabdas789&theme=tokyonight&utcOffset=5.5)
+---
+
+<div align="center">
+  Built with ⚡ by <a href="https://github.com/arnabdas789">Arnab Das</a>
+</div>
