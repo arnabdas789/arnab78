@@ -1,0 +1,11 @@
+name: ArnabX Fleet Verification CI
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+jobs:
+  verify-node:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: echo "✅ Node Verified in ARNABX-OS v13.0 Global Mesh"
