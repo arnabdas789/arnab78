@@ -23,3 +23,6 @@
 <div align="center">
   Built with ⚡ by <a href="https://github.com/arnabdas789">Arnab Das</a>
 </div>
+
+---
+⭐ **Star this repository** if you find it helpful! Explore **60+ free browser developer tools** at **[Arnab Das's Tools Hub](https://arnabdas789.github.io/arnabdas789/tools.html)** or follow **[@arnabdas789](https://github.com/arnabdas789)**.
