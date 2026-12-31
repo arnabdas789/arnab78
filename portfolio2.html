@@ -13,7 +13,95 @@ input,textarea{width:100%;background:#0a1428;border:1px solid #334;color:#fff;pa
 button{width:100%;padding:15px;background:transparent;border:1px solid #d4af37;color:#fff;font-weight:bold}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:25px 0}
 .stats b{font-size:28px}.stats span{display:block;color:#889;font-size:11px;letter-spacing:2px}
-</style></head><body><style id="run-css">@keyframes runtext{from{transform:translateX(100%)}to{transform:translateX(-100%)}}#runbar{overflow:hidden;background:#000;border-bottom:1px solid #00ff88;padding:8px 0;position:sticky;top:0;z-index:99}#runbar div{display:inline-block;white-space:nowrap;color:#00ff88;font-family:monospace;font-weight:bold;animation:runtext 12s linear infinite}</style><div id="runbar"><div>Assalamu alaikum guys &nbsp;•&nbsp; Hello friends &nbsp;•&nbsp; Kamon acho bhai &nbsp;•&nbsp; From Kolkata, India &nbsp;•&nbsp; ARNAB &nbsp;•&nbsp;</div></div>
+</style>
+<style id="arnab-reactor-ring">
+.arnab-reactor {
+  position: relative;
+  width: 208px;
+  height: 208px;
+  margin: 0 auto 25px;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+}
+.arnab-reactor::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  padding: 4px;
+  background: conic-gradient(
+    #00ff66, #00eaff, #071bff, #00ff66,
+    #d4ff00, #00ff66
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box,
+                linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: reactorSpin 4s linear infinite;
+  filter: drop-shadow(0 0 8px #00ff66);
+  z-index: 2;
+  pointer-events: none;
+}
+.arnab-reactor::after {
+  content: "";
+  position: absolute;
+  inset: -9px;
+  border: 1px dashed rgba(0,255,136,.8);
+  border-radius: 50%;
+  box-shadow: 0 0 16px #00ff66, inset 0 0 12px #00eaff;
+  animation: reactorReverse 12s linear infinite;
+  z-index: 0;
+  pointer-events: none;
+}
+.arnab-reactor img.liveborder {
+  position: relative;
+  z-index: 1;
+  display: block !important;
+  width: 180px !important;
+  height: 180px !important;
+  margin: 0 !important;
+  border: 3px solid #eaffef !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+  box-shadow: 0 0 12px #00ff66, 0 0 30px rgba(0,255,136,.7) !important;
+  animation: reactorPulse 3s ease-in-out infinite;
+}
+@keyframes reactorSpin {
+  to { transform: rotate(360deg); }
+}
+@keyframes reactorReverse {
+  to { transform: rotate(-360deg); }
+}
+@keyframes reactorPulse {
+  0%,100% { box-shadow: 0 0 12px #00ff66, 0 0 25px #00eaff; }
+  50% { box-shadow: 0 0 25px #00ff66, 0 0 45px #00eaff; }
+}
+@media(max-width:600px) {
+  .arnab-reactor { width: 208px; height: 208px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .arnab-reactor::before, .arnab-reactor::after,
+  .arnab-reactor img { animation: none !important; }
+}
+
+/* ARNAB PHOTO VISIBILITY GUARD */
+.arnab-reactor {
+  display: grid !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+.arnab-reactor img.liveborder {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  width: 180px !important;
+  height: 180px !important;
+  object-fit: cover !important;
+}
+</style>
+
+</head><body><style id="run-css">@keyframes runtext{from{transform:translateX(100%)}to{transform:translateX(-100%)}}#runbar{overflow:hidden;background:#000;border-bottom:1px solid #00ff88;padding:8px 0;position:sticky;top:0;z-index:99}#runbar div{display:inline-block;white-space:nowrap;color:#00ff88;font-family:monospace;font-weight:bold;animation:runtext 12s linear infinite}</style><div id="runbar"><div>Assalamu alaikum guys &nbsp;•&nbsp; Hello friends &nbsp;•&nbsp; Kamon acho bhai &nbsp;•&nbsp; From Kolkata, India &nbsp;•&nbsp; ARNAB &nbsp;•&nbsp;</div></div>
 </div>
 <nav><span>ARNAB.</span><a class="btn" href="#contact">LET'S TALK</a></nav>
 <div class="sec"><img class="liveborder" src="arnab.jpg" style="width:180px;height:180px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 25px"><h1>I BUILD<br>DIGITAL<br>EXPERIENCES.</h1>
@@ -264,4 +352,48 @@ if(n.nodeValue.indexOf('upstream')>-1)n.nodeValue='Music dobara load ho raha hai
 }
 }
 cleanText();setInterval(cleanText,5000);
-</script></body></html>
+</script>
+<script id="arnab-reactor-ring-script">
+(function () {
+  function installReactor() {
+    const section = document.querySelector('.sec');
+    if (!section) return;
+
+    let img = section.querySelector('img.liveborder');
+    if (!img) return;
+
+    let frame = img.closest('.arnab-reactor');
+
+    if (!frame) {
+      frame = document.createElement('div');
+      frame.className = 'arnab-reactor';
+      img.parentNode.insertBefore(frame, img);
+      frame.appendChild(img);
+    }
+
+    img.setAttribute('src', 'arnab.jpg');
+    img.style.setProperty('display', 'block', 'important');
+    img.style.setProperty('visibility', 'visible', 'important');
+    img.style.setProperty('opacity', '1', 'important');
+
+    if (!frame.isConnected) {
+      const heading = section.querySelector('h1');
+      if (heading) section.insertBefore(frame, heading);
+      else section.prepend(frame);
+    }
+
+    if (!img.isConnected) frame.appendChild(img);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', installReactor);
+  } else {
+    installReactor();
+  }
+
+  const observer = new MutationObserver(installReactor);
+  observer.observe(document.body, { childList: true, subtree: true });
+})();
+</script>
+
+</body></html>

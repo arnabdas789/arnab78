@@ -60,6 +60,121 @@ document.addEventListener('DOMContentLoaded',()=>{
  frame.appendChild(img);
 });
 </script>
+
+<style id="arnab-neon-reference">
+body {
+  background:
+    radial-gradient(ellipse at 50% 35%, #09200e 0%, #020805 48%, #000 100%) !important;
+  color: #f5fff7 !important;
+}
+body > .card {
+  position: relative;
+  width: min(88%, 760px) !important;
+  margin: 35px auto !important;
+  padding: 35px 22px !important;
+  box-sizing: border-box;
+  text-align: center !important;
+  background: rgba(0, 8, 3, .94) !important;
+  border: 2px solid #39ff14 !important;
+  border-radius: 25px !important;
+  box-shadow: 0 0 12px #39ff14, inset 0 0 35px #06250b,
+              0 0 55px rgba(57,255,20,.35) !important;
+  animation: arnabCardGlow 3s ease-in-out infinite;
+}
+body > .card::before {
+  content: "";
+  position: absolute;
+  inset: -9px;
+  border: 2px solid #aaff00;
+  border-radius: 30px;
+  opacity: .65;
+  pointer-events: none;
+  animation: arnabBorderGlow 3s ease-in-out infinite;
+}
+body > .card img.main {
+  display: block !important;
+  width: 220px !important;
+  height: 220px !important;
+  max-width: 75vw;
+  margin: 8px auto 25px !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+  border: 7px solid #eaffef !important;
+  box-shadow: 0 0 12px #39ff14, 0 0 35px #00ff66 !important;
+  animation: arnabPortraitFloat 4s ease-in-out infinite;
+}
+body > .card h1 {
+  color: #eaffef !important;
+  font-size: clamp(30px, 6vw, 58px) !important;
+  text-shadow: 0 0 12px #39ff14, 0 0 28px #00ff66;
+}
+body > .card h2 {
+  color: #39ff70 !important;
+  letter-spacing: 2px;
+}
+body > .card p {
+  color: #e5eee7 !important;
+  line-height: 1.8;
+}
+body > .card .btn {
+  display: inline-block;
+  color: #39ff70 !important;
+  border: 2px solid #39ff70 !important;
+  border-radius: 50px !important;
+  padding: 13px 30px !important;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 0 15px rgba(57,255,20,.5);
+}
+@keyframes arnabCardGlow {
+  0%,100% { box-shadow: 0 0 12px #39ff14, inset 0 0 25px #06250b; }
+  50% { box-shadow: 0 0 32px #39ff14, inset 0 0 45px #073b12; }
+}
+@keyframes arnabBorderGlow {
+  0%,100% { opacity: .45; }
+  50% { opacity: 1; }
+}
+@keyframes arnabPortraitFloat {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+}
+@media(max-width:600px) {
+  body > .card { width: 91% !important; padding: 28px 14px !important; }
+  body > .card img.main { width: 185px !important; height: 185px !important; }
+}
+@media(prefers-reduced-motion:reduce) {
+  body > .card, body > .card::before, body > .card img.main {
+    animation: none !important;
+  }
+}
+
+/* Final portrait frame override */
+#arnab-portrait-frame {
+  width: 220px !important;
+  height: 220px !important;
+  padding: 0 !important;
+  margin: 8px auto 25px !important;
+  border: 7px solid #eaffef !important;
+  border-radius: 50% !important;
+  overflow: visible !important;
+  box-shadow: 0 0 15px #39ff14, 0 0 35px #00ff66 !important;
+}
+#arnab-portrait-frame img.main {
+  width: 100% !important;
+  height: 100% !important;
+  max-height: none !important;
+  border: 0 !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+}
+@media(max-width:600px) {
+  #arnab-portrait-frame {
+    width: 185px !important;
+    height: 185px !important;
+  }
+}
+</style>
+
 </head><body><style id="run-css">@keyframes runtext{from{transform:translateX(100%)}to{transform:translateX(-100%)}}#runbar{overflow:hidden;background:#000;border-bottom:1px solid #00ff88;padding:8px 0;position:sticky;top:0;z-index:99}#runbar div{display:inline-block;white-space:nowrap;color:#00ff88;font-family:monospace;font-weight:bold;animation:runtext 12s linear infinite}</style><div id="runbar"><div>Assalamu alaikum guys &nbsp;•&nbsp; Hello friends &nbsp;•&nbsp; Kamon acho bhai &nbsp;•&nbsp; From Kolkata, India &nbsp;•&nbsp; ARNAB &nbsp;•&nbsp;</div></div><div class="card"><img onerror="this.style.display='none'" class="main" src="arnab.jpg"><h1>Hello, I am Arnab</h1><h2>From Kolkata, West Bengal</h2><p>ARNAB - me/she/her</p><p><b>100</b> Posts | <b>7,756</b> Followers | <b>1,745</b> Following</p><p>-3:17<br>WHAT'S LIFE WITHOUT A LITTLE RISK<br>-STRANGER<br>HEAVEN IS A PLACE ON EARTH WITH UH</p><a class="btn" href="https://wa.me/916291442697">WhatsApp</a></a>
 <div id="speedbox" style="background:#161b22;border-radius:15px;padding:15px;margin:15px auto;max-width:480px;text-align:center">
 
